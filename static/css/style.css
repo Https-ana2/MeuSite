@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color:#b978e3;
+    color: #fff;
+}
+
+.header nav a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+}
+
+.img {
+    display: flex;
+    justify-content: center;
+    size-adjust: 200px;
+}
+
+.h1 {
+    display: flex;
+    justify-content: center;
+}
